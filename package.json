@@ -1,0 +1,21 @@
+{
+  "name": "k-uuid",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "exports": "./index.js",
+  "scripts": {
+    "demo": "node demo/server.js",
+    "test": "node --test",
+    "samples": "node samples.js",
+    "compare": "node compare.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "index.js",
+    "javascript/src/",
+    "spec/"
+  ]
+}

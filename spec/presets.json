@@ -1,0 +1,18 @@
+{
+  "standard": {
+    "length": 12, "separator": "-",
+    "initials": "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ",
+    "vowels": "ㅏㅐㅑㅓㅕㅗㅛㅜㅠㅡㅣ", "finals": "ㄴㅁㅇ",
+    "excludeSyllables": [],
+    "allowDoubleConsonants": true, "allowYVowels": true, "allowFinals": true,
+    "maxFinalRatio": 0.5, "allowConsecutiveFinals": false,
+    "avoidLiaison": true, "avoidAssimilation": true,
+    "avoidComplexSyllables": false, "restrictFinalCombinations": true
+  },
+  "readable": { "avoidComplexSyllables": true, "maxFinalRatio": 0.35 },
+  "simple": { "allowDoubleConsonants": false, "allowYVowels": false, "allowFinals": false },
+  "dense": {
+    "finals": "ㄱㄴㄹㅁㅂㅅㅇ", "allowConsecutiveFinals": true,
+    "maxFinalRatio": 1, "restrictFinalCombinations": false
+  }
+}

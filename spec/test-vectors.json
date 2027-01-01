@@ -1,0 +1,23 @@
+{
+  "counts": [
+    {"options":{"length":2},"count":"105769"},
+    {"options":{"preset":"standard","length":8},"count":"80943800197790536201","minimum":15},
+    {"options":{"preset":"readable","length":8},"count":"15550585993916015625","minimum":16},
+    {"options":{"preset":"simple","length":8},"count":"8507630225817856","minimum":19},
+    {"options":{"preset":"dense","length":8},"count":"4427313390404679782177944","minimum":12},
+    {"options":{"initials":"ㄱ","vowels":"ㅏ","finals":"ㄴ","allowConsecutiveFinals":true,"length":50,"maxFinalRatio":0.58},"count":"1011824431369488"},
+    {"options":{"initials":"ㅈ","vowels":"ㅏㅑ","allowFinals":false,"length":1},"count":"1","minimum":null}
+  ],
+  "ranks": [
+    {"options":{"initials":"ㄱㄴ","vowels":"ㅏ","finals":"ㄴ","length":2},"keys":["가가","가나","가간","가난","나가","나나","나간","나난","간가","간나","난가","난나"]},
+    {"options":{"initials":"ㄱ","vowels":"ㅏ","finals":"ㄴ","length":3},"keys":["가가가","가간가","간가가"]},
+    {"options":{"initials":"ㅈ","vowels":"ㅏㅑ","allowFinals":false,"length":2},"keys":["자자"]}
+  ],
+  "normalization": [
+    {"input":" 쟈-츄 쪄 죵 ","key":"자추쩌종"},
+    {"input":"간-아","key":null},
+    {"input":"국물","key":null},
+    {"options":{"avoidAssimilation":false},"input":"국물","key":"국물"},
+    {"options":{"separator":"≠"},"input":"가≠가","key":"가가"}
+  ]
+}

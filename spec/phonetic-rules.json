@@ -1,0 +1,16 @@
+{
+  "initials": "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ",
+  "vowels": "ㅏㅐㅑㅓㅕㅗㅛㅜㅠㅡㅣ",
+  "finals": "ㄱㄴㄹㅁㅂㅅㅇ",
+  "doubleConsonants": "ㄲㄸㅃㅆㅉ",
+  "aliases": {"ㅑ":"ㅏ", "ㅕ":"ㅓ", "ㅛ":"ㅗ", "ㅠ":"ㅜ"},
+  "aliasInitials": "ㅈㅉㅊ",
+  "easyFinalInitials": "ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅍㅎ",
+  "easyFinalVowels": "ㅏㅓㅗㅜㅣ",
+  "yVowelInitials": "ㄱㄴㄹㅁㅂㅅㅇㅎ",
+  "liaisonInitial": "ㅇ",
+  "blockedAfter": {
+    "ㄱ": "ㄹㄴㅁㄱㄷㅂㅅㅈㅎ", "ㄴ": "ㄹ", "ㄹ": "ㄹㄴ", "ㅁ": "ㄹ",
+    "ㅂ": "ㄹㄴㅁㄱㄷㅂㅅㅈㅎ", "ㅅ": "ㄹㄴㅁㄱㄷㅂㅅㅈㅎ", "ㅇ": "ㄹ"
+  }
+}
